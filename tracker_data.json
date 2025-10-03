@@ -1,0 +1,20 @@
+[
+  {
+    "text": "Call Sumit to discuss project requirements.",
+    "status": "done",
+    "category": "Planning",
+    "timestamp": "2025-10-03 23:45"
+  },
+  {
+    "text": "Main feature development finished.",
+    "status": "done",
+    "category": "Coding",
+    "timestamp": "2025-10-03 23:46"
+  },
+  {
+    "text": "Deployed to the portal.",
+    "status": "done",
+    "category": "Deployment",
+    "timestamp": "2025-10-03 23:47"
+  }
+]
